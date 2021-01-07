@@ -1,2 +1,3 @@
 # フロントエンド
 ## [[Angular]]
+## [[TypeScript]]
