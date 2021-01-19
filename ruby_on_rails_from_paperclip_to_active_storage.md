@@ -13,3 +13,11 @@
 1. アプリのビューを更新する
 1. アプリのコントローラーを更新する
 1. アプリのモデルを更新する
+### 2)より
+1. ActiveStorageのインストールとストレージの設定
+1. mini_magicのgem追加
+1. paperclipのgemを外す
+1. モデルにActiveStorageの設定をする
+1. 元データをActiveStorageのレコードに再登録する
+1. Viewの更新
+1. default_url対応(active_storageにはdefault_urlが無いので...)
