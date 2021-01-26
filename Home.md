@@ -8,3 +8,4 @@ the work-note wiki.
 ## 参考に出来る技術ブログ
 * [ロコガイド テックブログ](https://techblog.locoguide.co.jp/)
 * [アクトインディ テックブログ](https://tech.actindi.net/)
+* [Classi開発者ブログ](https://tech.classi.jp/)
