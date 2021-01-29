@@ -1,6 +1,6 @@
 the work-note wiki.
 
-# プログラミング作業ノート
+# プログラミングノート
 ## [[Android Java関連|android_java]]
 ## [[フロントエンド|frontend]]
 ## [[Rails関連|ruby_on_rails]]
